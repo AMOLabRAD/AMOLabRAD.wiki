@@ -1,4 +1,8 @@
-# LabRAD Guide
+# Unofficial LabRAD Guide
+
+This wiki is unofficial documentation of labrad with pylabrad by a couple of AMO groups.
+
+Official documentation of [pylabrad](https://github.com/martinisgroup/pylabrad/wiki)
 
 ## Introduction 
 
