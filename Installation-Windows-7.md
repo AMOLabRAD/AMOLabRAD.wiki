@@ -1,6 +1,8 @@
 ## Install pylabrad Requirements
 
 * Install python 2.7 http://python.org/download/releases/2.7.3/
+After installing this...
+
 * Install Zope.Interface for Python 2.7: http://pypi.python.org/pypi/zope.interface/4.0.1 
 
 
