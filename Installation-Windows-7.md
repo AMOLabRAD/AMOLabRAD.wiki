@@ -44,7 +44,7 @@ Then use the windows shell.
     setup.py install
 
 ## Git
-Pull files from martinez group rep at https://github.com/martinisgroup/pylabrad
+Pull files from Martinis group rep at https://github.com/martinisgroup/pylabrad
 cd into folder with pylabrad
 and in windows shell:
     setup.py install
