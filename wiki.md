@@ -83,7 +83,7 @@ To access this code from a client, for example to load spinbox values, you'll wa
         """
          
         ramp_steps = yield self.pv.get_parameter('MOT_free_expansion', 'ramp_steps')
-        ramp_steps = int(ramp_steps)  # To get the default value
+        ramp_steps = int(ramp_steps)  
         
         ramp_time  = yield self.pv.get_parameter('MOT_free_expansion', 'ramp_time')
 
