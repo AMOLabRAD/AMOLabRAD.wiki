@@ -66,14 +66,29 @@ Value(30.0, 'ms')
 ```
 which is a labrad.units type with units of milliseconds.
 
-To access this code from a client, for example to load spinbox values, you'll want to run the following somewhere in the initialization (should have an example server and client for this).
+To access this code from a client, for example to load spinbox values, you'll want to run the following somewhere in the initialization (should have a concrete example server and client for this).
 
 ```python
+### from an initialization procedure of a QtGui.QWidget that is a client
+    # self.pv = self.cxn.parametervault has already been called before the below.   
+
+    # Load parameter vault values
+    yield self.init_PV_values() 
 
 
+    @inlineCallbacks
+    def init_PV_values(self):
+        """
+        Connect widgets to the Parameter Vault values.
+        """
+         
+        ramp_steps = yield self.pv.get_parameter('MOT_free_expansion', 'ramp_steps')
+        ramp_steps = int(ramp_steps)  # To get the default value
+        
+        ramp_time  = yield self.pv.get_parameter('MOT_free_expansion', 'ramp_time')
 
 ```
-
+ramp_steps and ramp_time can then be connected to the appropriate widgets.
 
 #### Supported types
 
