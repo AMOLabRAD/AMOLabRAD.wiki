@@ -59,6 +59,7 @@ The port can also be specified with ``LABRADPORT``, but we only use the default.
 
 Navigate to ``Control Panel\System and Security\System``. Then add the variables with ``Advanced system settings->Environment variables``
 
+
 ### Ubuntu
 
 These variables are added to ``/etc/environment/`` to make them global or to ``~/.pam_environment`` to make them specific to a given user. You may need to restart for these changes to take effect.
