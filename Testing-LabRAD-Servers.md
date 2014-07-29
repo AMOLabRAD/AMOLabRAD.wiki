@@ -16,4 +16,8 @@ and
 
 \tests\lib\servers\test_BasicServer.py
 
+
+##### Related areas
+Synchronous testing 
+
 [Back to Main Wiki](https://github.com/LabRAD/LabRAD/wiki)
