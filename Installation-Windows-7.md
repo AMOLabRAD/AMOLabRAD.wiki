@@ -52,7 +52,7 @@ and in windows shell:
 
 * Install pyserial from http://pypi.python.org/pypi/pyserial . Note that pyserial 2.6 is used with python 2.7.
 * Install numpy from http://sourceforge.net/projects/numpy/files/ (choose python2.7 version)
-* Install matplotlib from http://sourceforge.net/projects/matplotlib/files/ (choose python2.7 version)
+* Install matplotlib from http://sourceforge.net/projects/matplotlib/files/ (choose python2.7 version) - additional information would be helpful here, especially for Windows.
 * Install PyQT for python 2.7 from http://www.riverbankcomputing.co.uk/software/pyqt/download
 * Install scipy from http://sourceforge.net/projects/scipy/files/scipy/0.9.0/ 
 
