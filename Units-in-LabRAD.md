@@ -43,7 +43,7 @@ Value(2000.0, 'ms')
 2000.0
 >>> new_val.units
 'ms'
-
+```
 A quicker way to get the value after conversion is
 ```python   
 >>> val['s']
