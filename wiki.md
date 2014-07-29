@@ -42,6 +42,35 @@ value = ('parameter', [0.0 ms, 1000.0 ms, 30.0 ms])
 ```
 This is now a labrad.units type with units of seconds.  The units, including order of magnitude, have to be identical for the min, max and default values.  [Note](wiki/LabRAD-idiosyncrasies): floats in the LabRAD Registry must include a number after the decimal point.
 
+To access these values from the command prompt we do the following.
+```python
+>>> cxn = labrad.connect()
+>>> pv = cxn.parametervault
+>>> rs = pv.get_parameter('MOT_free_expansion', 'ramp_steps')
+>>> rs
+10L
+```
+To convert this to a int:
+```python
+>>> rs = int(rs)
+>>> rs
+10
+```
+Similarly, for the ramp time:
+>>> rt = pv.get_parameter('MOT_free_expansion', 'ramp_time')
+>>> rt
+Value(30.0, 'ms')
+```
+which is a labrad.units type with units of milliseconds.
+
+To access this code from a client, for example to load spinbox values, you'll want to run the following somewhere in the initialization (should have an example server and client for this).
+
+```python
+
+
+
+```
+
 
 #### Supported types
 
