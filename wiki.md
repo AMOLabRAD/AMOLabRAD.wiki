@@ -51,12 +51,15 @@ To access these values from the command prompt we do the following.
 10L
 ```
 To convert this to a int:
+
 ```python
 >>> rs = int(rs)
 >>> rs
 10
 ```
+
 Similarly, for the ramp time:
+```python
 >>> rt = pv.get_parameter('MOT_free_expansion', 'ramp_time')
 >>> rt
 Value(30.0, 'ms')
