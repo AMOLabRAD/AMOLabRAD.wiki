@@ -1,7 +1,22 @@
 ## Install pylabrad Requirements
 
 * Install python 2.7 http://python.org/download/releases/2.7.3/
-After installing this...
+Latest in the 2.7 line is 2.7.8.
+
+To check that python was installed correctly, at the "Command Prompt" enter
+
+```
+> python
+```
+This should output python version information, and open up the python command prompt
+```python
+>>>
+```
+
+If this did not happen, but an error about 'python' not being a valid command came up, then you likely need to edit your "path" environment variable.  Include at the end of the environment variable (with no spaces after the last existing entry) ";C:\Python27".  While there also include ";C:\Python27\Scripts", this will allow you to use some python tools on the command prompt that will be helpful later.  The "path" environment variable should now have at the end
+";C:\Python27;C:\Python27\Scripts".  
+The last step is to restart your computer.  At this point "python" should be a valid command on the Windows "Command Prompt".
+
 
 * Install Zope.Interface for Python 2.7: http://pypi.python.org/pypi/zope.interface/4.0.1 
 
