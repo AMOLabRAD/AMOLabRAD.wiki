@@ -17,6 +17,16 @@ Or Download zope.interface-4.0.1.win-amd64-py2.7.exe (md5) and follow installati
 
 This can be done in two ways: using the binary file or installing from source:
 
+### pylabrad Home
+
+pylabrad is currently hosted on github, here:
+
+https://github.com/martinisgroup/pylabrad
+
+
+
+
+
 ### Binary
 
 This is the easiest way but may not provide the latest bug-fixes. Download and install from http://sourceforge.net/projects/pylabrad/files/pylabrad/. You may need to run this installation file as administrator.
