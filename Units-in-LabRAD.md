@@ -9,72 +9,79 @@ The specification of units accomplishes multiple goals. First, it provides a san
 Units in pylabrad can be accessed in labrad.untis. WithUnit allows to attach units to floating point and complex numbers. 
 
 ```python
->>>from labrad.units import WithUnit
->>>import labrad.units as U
+>>> from labrad.units import WithUnit
+>>> import labrad.units as U
 ```
 
  Let's create our first value of 2 seconds.
-
-    >>> val = WithUnit(2, 's')
-    >>> val
-    Value(2.0, 's')
+```python
+>>> val = WithUnit(2, 's')
+>>> val
+Value(2.0, 's')
+```
 
 Equivalently, one can create this value by multiplying the factor 2 directly the unit
-
-    >>> val = 2*U.s
-    Value(2.0, 's')
+```python
+>>> val = 2*U.s
+Value(2.0, 's')
+```
 
 The Value class contains both the numerical value and the units. These can be accessed in the following way:
-
-    >>> val.value
-    2.0
-    >>> val.units
-    's'
+```python
+>>> val.value
+2.0
+>>> val.units
+'s'
+```
 
 Lets now convert value to a different unit:
-     
-    >>> new_val = val.inUnitsOf('ms')
-    >>> new_val
-    Value(2000.0, 'ms')
-    >>> new_val.value
-    2000.0
-    >>> new_val.units
-    'ms'
+```python     
+>>> new_val = val.inUnitsOf('ms')
+>>> new_val
+Value(2000.0, 'ms')
+>>> new_val.value
+2000.0
+>>> new_val.units
+'ms'
 
 A quicker way to get the value after conversion is
-   
-    >>> val['s']
-    2.0
-    >>> val['ms']
-    2000.0
+```python   
+>>> val['s']
+2.0
+>>> val['ms']
+2000.0
+```
 
 Lets use this to calculate the number of seconds in one year: the converted units do not have to be SI, they just need to be compatible.
-    
-    >>> WithUnit(1, 'y')['s']
-    31557600.0
-
+```python    
+>>> WithUnit(1, 'y')['s']
+31557600.0
+```
 What if we try to convert seconds to kilograms?
-
-    >>> WithUnit(1, 's')['kg']
-    TypeError: Incompatible units: 's', 'kg'
+```python
+>>> WithUnit(1, 's')['kg']
+TypeError: Incompatible units: 's', 'kg'
+```
 
 ### Comparing Units
 
 We are able to compare values with units. For instance:
-
-    >>> WithUnit(1,'s') == WithUnit(1, 'ms')
-    False
-    >>> WithUnit(1,'s') == WithUnit(1000, 'ms')
-    True
-    >>> WithUnit(1,'s') < WithUnit(2, 'ms')
-    False
+```python
+>>> WithUnit(1,'s') == WithUnit(1, 'ms')
+False
+>>> WithUnit(1,'s') == WithUnit(1000, 'ms')
+True
+>>> WithUnit(1,'s') < WithUnit(2, 'ms')
+False
+```
 
 ### List of available units
 
 Previously we accessed the unit second as U.s. To get a list of all available units run
 
-
-    >>> U.description()
+```python
+>>> U.description()
+```
 
 The list of all predefined fundamental constants can be seen in _/labrad/units.py_
 
@@ -85,15 +92,15 @@ The list of all predefined fundamental constants can be seen in _/labrad/units.p
 * The current implementation does not reduce the value to dimensionless units. One can use inUnitsOf or inBaseUnits methods to access the dimensionless value.
 
 ***
-
-    >>> val = WithUnit(1,'s') / WithUnit(1, 'ms')
-    >>> val
-    Value(1.0, 's/ms')
-    >>> val.inBaseUnits()
-    Value(1000.0, '')
-    >>> val.inUnitsOf('')
-    Value(1000.0, '')
-
+```python
+>>> val = WithUnit(1,'s') / WithUnit(1, 'ms')
+>>> val
+Value(1.0, 's/ms')
+>>> val.inBaseUnits()
+Value(1000.0, '')
+>>> val.inUnitsOf('')
+Value(1000.0, '')
+```
 * A known bug where comparing a value with units with a floating number such as `` WithUnit(1,'ms') < 2.0``  results in RuntimeError, Maximum Recursion Exceeded. 
 
 * * This happens because in ``labrad.units``: the line ``return cmp(self, other)`` of ``__lt__(self, other)`` calls ``__lt__(self, other)`` again. Likely ``cmp`` calls ``__gt__`` of a ``float`` which then calls ``__lt__`` once again. In python 3 ``cmp`` and ``__cmp___`` were removed because of such issues. These issues can be solved by having something similar to ``__eq__`` where ``False`` is returned if two objects are not of the same type.
