@@ -1,4 +1,3 @@
-
 ### How-To
 
 The serial server is roughly analogous to the better developed GPIB server.
@@ -40,6 +39,8 @@ The combination of manufacturer, product, and serial should uniquely identify ea
 After triggering our new udev rule, the device will be accessible accessible via ```/dev/mydevice```. One can also specify ```NAME ="ttyUSB10"``` to have a permanent reference.
 
     $ udevadm trigger
+
+One may also use the folder /dev/serial/by-id/ this should avoid changing ports
  
 
 #### Ubuntu Ports Not Found
