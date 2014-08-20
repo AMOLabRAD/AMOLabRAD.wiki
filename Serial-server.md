@@ -21,10 +21,12 @@ Changed the original serial_server_v1_1 found among provided LabRAD [modules](ht
 
 #### Port Names Keep Changing
 
-Fast way:
-One may also use the folder /dev/serial/by-id/ this should avoid changing ports
+#####Fast way:
 
-Probably safer way?:
+One may use the folder /dev/serial/by-id/ this should avoid changing ports
+
+#####Probably safer way?:
+
 Devices may get assigned a new port name (```COM1``` instead of ```COM0``` or ```ttyUSB1``` instead of ```ttyUSBO```) if they are restarted while the port is open. This is the case, for instance, when the serial server and the device server are both running while the physical device is restarted. To avoid this issue, the device server has to be turned off before power cycling or disconnecting the device.
 
 Alternatively, by defining ```udev rules```, we can address each device using an alias regardless of which port it decides to connect to.  Say, for example, that the deice is currently assigned to ```/dev/ttyUSB1```. Using ```udevadm```, we can determine complete information about the device attributes:
