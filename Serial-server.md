@@ -1,3 +1,10 @@
+
+### How-To
+
+The serial server is roughly analogous to the better developed GPIB server.
+
+It uses the LabRAD Registry to communicate to identify serial devices.  To facilitate this the serial server requires a folder at the highest level of the Registry called "Ports".  Inside this folder specific serial devices should be listed as the "key" with the corresponding "value" being their port address.
+
 ### Version Tracking ###
 
 #### Version 1.3 ####
