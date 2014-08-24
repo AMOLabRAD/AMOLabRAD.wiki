@@ -21,7 +21,11 @@ Then make a new virtual env
 
 ## Install pylabrad
 
-There are two ways to install ``pylabrad`` described in the subsections below.
+There are three ways to install ``pylabrad`` described in the subsections below.
+
+### Pull the pylabrad packages from GIT (best)
+
+the link is here https://github.com/martinisgroup/pylabrad
 
 ### Through PIP
 
