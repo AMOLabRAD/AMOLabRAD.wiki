@@ -27,10 +27,10 @@ There are three ways to install ``pylabrad`` described in the subsections below.
 
 the link is here https://github.com/martinisgroup/pylabrad , clone the repository then cd in the folder type:
 
-```
+```bash
 python setup.py install
 
-```bash
+```
 
 ### Through PIP
 
