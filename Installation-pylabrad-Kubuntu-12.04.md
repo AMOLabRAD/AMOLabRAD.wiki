@@ -63,7 +63,7 @@ In addition to the basic pylabrad installation, the user may want to install sci
     sudo apt-get install libpng12-dev libjpeg8-dev libfreetype6-dev
     pip install matplotlib
    
-    alternatively (this had better luck recently)
+    alternatively  aptitude may be better (this had better luck recently)
     sudo apt-get install python-matplotlib
 
 #### configure to use Qt4 backend
@@ -82,6 +82,10 @@ to state:
 ### scipy
     sudo apt-get install libatlas-base-dev gfortran
     pip install scipy
+
+    or aptitude
+
+    sudo apt-get install python-scipy
 ### pyserial
     pip install pyserial
 ### miscellaneous pip packages 
