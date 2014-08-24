@@ -62,6 +62,9 @@ In addition to the basic pylabrad installation, the user may want to install sci
 ### matplotlib
     sudo apt-get install libpng12-dev libjpeg8-dev libfreetype6-dev
     pip install matplotlib
+   
+    alternatively (this had better luck recently)
+    sudo apt-get install python-matplotlib
 
 #### configure to use Qt4 backend
 
