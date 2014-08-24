@@ -99,6 +99,10 @@ to state:
 ### treedict
     pip install treedict
 
+    treedict can also be installed with
+
+    sudo easy_install treedict
+
 
 ### PyQt 
 
