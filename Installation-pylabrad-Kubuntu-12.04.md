@@ -25,7 +25,12 @@ There are three ways to install ``pylabrad`` described in the subsections below.
 
 ### Pull the pylabrad packages from GIT (best)
 
-the link is here https://github.com/martinisgroup/pylabrad
+the link is here https://github.com/martinisgroup/pylabrad , clone the repository then cd in the folder type:
+
+```
+python setup.py install
+
+```bash
 
 ### Through PIP
 
