@@ -25,6 +25,11 @@ There are three ways to install ``pylabrad`` described in the subsections below.
 
 ### Pull the pylabrad packages from GIT (best)
 
+first get twisted
+
+```bash
+```pip install twisted
+ 
 the link is here https://github.com/martinisgroup/pylabrad , clone the repository then cd in the folder type:
 
 ```bash
