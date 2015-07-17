@@ -31,6 +31,8 @@ first get twisted
 pip install twisted
 ``` 
 
+then get labrad
+
 the link is here https://github.com/martinisgroup/pylabrad , clone the repository then cd in the folder type:
 
 ```bash
